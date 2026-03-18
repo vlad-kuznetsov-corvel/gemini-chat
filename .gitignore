@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (contains secrets)
+.env
+
+# TypeScript compiled output
+*.js.map
+*.d.ts.map
+
+# ts-node cache
+tsconfig.tsbuildinfo
+
+# Vite cache
+.vite/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
